@@ -1,0 +1,16 @@
+{
+  "title": "别再当 Agent 的监工",
+  "subtitle": "让 AI 编码团队自己干活、自己验收、自己合并",
+  "author": "Neo",
+  "language": "zh",
+  "version": "2.0.0",
+  "pub_date": "2026-12-28",
+  "identifier": "urn:uuid:8b73395d-b0c2-4200-ab1a-81af9938eed9",
+  "description": "第二版。一本写给已经用上编码 Agent、却被拖成全职监工的开发者与技术负责人的实践指南：从让 Agent 复述目标、给验证技能与功能地图，到监督比自己快的 Agent、把纠正升级成架构与 lint、写过夜契约与决策日志、组建几个好 Bot——沿着信任曲线，走完从盯着一个 Agent 到自动合并 PR 的路。14 章，三部分。",
+  "license": "All Rights Reserved",
+  "genre": "tech-book",
+  "delegation_mode": "production",
+  "harness_version": "2.3.0",
+  "cover_alt": "深蓝底色上一条上升的金色曲线，沿线节点由少变多；书名《别再当 Agent 的监工》",
+  "chars_per_page": 750
+}

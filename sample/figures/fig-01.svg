@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="698" height="96" viewBox="0 0 698 96" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">
+<rect width="698" height="96" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a4a6a"/></marker></defs>
+<path d="M 118 48 C 163 48, 163 48, 208 48" fill="none" stroke="#4a4a6a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="97" y="38" width="131" height="20" fill="#ffffff" fill-opacity="0.95"/>
+<text x="163" y="53" text-anchor="middle" fill="#2b2b3d">Agent 能自己验证</text>
+<path d="M 304 48 C 349 48, 349 48, 394 48" fill="none" stroke="#4a4a6a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="285" y="38" width="128" height="20" fill="#ffffff" fill-opacity="0.95"/>
+<text x="349" y="53" text-anchor="middle" fill="#2b2b3d">你敢让它无人值守</text>
+<path d="M 490 48 C 535 48, 535 48, 580 48" fill="none" stroke="#4a4a6a" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="442" y="38" width="186" height="20" fill="#ffffff" fill-opacity="0.95"/>
+<text x="535" y="53" text-anchor="middle" fill="#2b2b3d">它交回的报告几乎不用返工</text>
+<rect x="22" y="22" width="96" height="52" rx="7" fill="#eef0fb" stroke="#3f4a8a" stroke-width="1.6"/>
+<text x="70" y="44" text-anchor="middle" fill="#1f1f2e">阶段一</text>
+<text x="70" y="61" text-anchor="middle" fill="#1f1f2e">紧盯</text>
+<rect x="208" y="22" width="96" height="52" rx="7" fill="#eef0fb" stroke="#3f4a8a" stroke-width="1.6"/>
+<text x="256" y="44" text-anchor="middle" fill="#1f1f2e">阶段二</text>
+<text x="256" y="61" text-anchor="middle" fill="#1f1f2e">本地验证</text>
+<rect x="394" y="22" width="96" height="52" rx="7" fill="#eef0fb" stroke="#3f4a8a" stroke-width="1.6"/>
+<text x="442" y="44" text-anchor="middle" fill="#1f1f2e">阶段三</text>
+<text x="442" y="61" text-anchor="middle" fill="#1f1f2e">云端异步</text>
+<rect x="580" y="22" width="96" height="52" rx="7" fill="#eef0fb" stroke="#3f4a8a" stroke-width="1.6"/>
+<text x="628" y="44" text-anchor="middle" fill="#1f1f2e">阶段四</text>
+<text x="628" y="61" text-anchor="middle" fill="#1f1f2e">自动合并</text>
+</svg>
