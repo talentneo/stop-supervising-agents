@@ -87,11 +87,12 @@
 |---|---|---|
 | [`templates/`](templates/README.md) | Nine ready-to-use templates: feature map, SKILL.md, eval task card & rubric, four-step doc audit, correction-upgrade checklist, cloud pilot checklist, overnight contract & decision log, eight prompts, skill map | **CC BY 4.0** |
 | [`sample/`](sample/00-前言.md) | Preface + Part I chapters 1–3 (Chinese) | All rights reserved, online reading only |
+| [`sample-en/`](sample-en/00-Front-matter.md) | English edition (*Stop Supervising Your Agents*): front matter + Part I chapters 1–2 | All rights reserved, online reading only |
 | [`pipeline/`](pipeline/) | mermaid → SVG figure scripts | MIT |
 
 ### Get the book
 
-Paid edition (Chinese): links will be added here once the 掘金小册 / 微信读书 / direct EPUB-PDF editions are live. An English edition is planned.
+Paid editions: Chinese (掘金小册 / 微信读书 / direct EPUB-PDF) and English (*Stop Supervising Your Agents*, EPUB/DOCX) — purchase links will be added here once they are live. Read the English sample in [`sample-en/`](sample-en/00-Front-matter.md).
 
 ### Writing
 
