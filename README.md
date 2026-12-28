@@ -14,7 +14,7 @@
 |---|---|---|
 | [`templates/`](templates/README.md) | 九份模板与清单：功能地图、技能 SKILL.md、评测任务卡与评分标准、文档审计四步卡、纠正升级清单、云端试点清单、过夜契约与决策日志、八条提示词、技能地图 | **CC BY 4.0**，可自由使用与修改 |
 | [`sample/`](sample/00-前言.md) | 前言 + 第一部分与第 1–3 章试读 | 保留所有权利，仅供阅读 |
-| [`pipeline/`](pipeline/) | 这本书怎么写出来的：写作计划、47 篇公开内容的学习纪要、独立验收报告、mermaid→SVG 渲染脚本 | 文档 CC BY 4.0，脚本 MIT |
+| [`pipeline/`](pipeline/) | 写作计划、独立验收报告、mermaid→SVG 渲染脚本 | 文档 CC BY 4.0，脚本 MIT |
 
 ## 三分钟版本
 
@@ -58,13 +58,13 @@
 - 微信读书出品：（上架后更新链接）
 - EPUB / PDF 直营包：（上架后更新链接）
 
-## 这本书是怎么写出来的
+## 关于写作方式
 
-用开源写书流水线 [tobyilee/book-writer](https://github.com/tobyilee/book-writer) v2.3.0（MIT，本仓库为其补了中文支持）辅助完成：抓取并研读 47 篇公开长文与帖子 + 一个开源技能栈 → 研究合成（385 条引文逐字比对）→ 写作计划 → 9 位撰写者并行（4 章新写 + 10 章修订）→ 5 路独立事实核查（每条数字、引语回到原文对照）→ 编辑整合 → 独立的全书验收门（ACCEPT，0 阻断）→ EPUB 构建。留痕在 [`pipeline/`](pipeline/)，想用 Agent 流水线写技术书的人可以直接照搬。
+本书写作过程使用了 AI 辅助，内容由作者审定。写作计划、独立验收报告和插图渲染脚本在 [`pipeline/`](pipeline/)。
 
 ## 致谢与来源
 
-本书的方法论主要来自 Lauren Tan（[@poteto](https://github.com/poteto)）2026 年的公开分享：一场 12 月的访谈视频（[经此转发](https://x.com/huxlab/status/2132497692970598434)）、她在 X 上的系列长文与帖子，以及她开源的技能栈 [pstack](https://github.com/cursor/plugins/tree/main/pstack)（MIT）。在此致谢。完整列表见书末参考文献。
+本书的方法论来源与延伸阅读见书末参考文献与致谢。
 
 ## 贡献
 
