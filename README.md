@@ -1,6 +1,7 @@
-# 别再当 Agent 的监工
+# 别再当 Agent 的监工 · Stop Supervising Your Agents
 
 > 让 AI 编码团队自己干活、自己验收、自己合并 —— 从复述目标到过夜交付。
+> Let your AI coding team do the work, verify it, and merge it — from restating the goal to overnight delivery. [English below](#english)
 
 用编码 Agent 写代码的头几个星期，很多人有一种错觉：写代码的时间省下来了。再过几个星期，另一种感受追上来——省下的时间又花在了审查上。你把截图和报错贴进对话框，等它说"找到了"，再自己跑一遍——没找到。到底是我在用 Agent，还是 Agent 在用我？
 
@@ -69,3 +70,33 @@
 ## 贡献
 
 模板和流水线欢迎 issue 与 PR。书的正文不在此仓库，错漏请提 issue，我会在下一版修正。
+
+---
+
+## English
+
+*Stop Supervising Your Agents* is a practical book for developers and tech leads who use coding agents (Cursor, Claude Code, Codex, Copilot…) and have ended up as full-time supervisors: pasting screenshots, copying errors, reviewing every diff. The core claim: **your parallelism is bounded not by the model but by your trust in the agent — and trust is engineered, not declared.** The book walks a "trust curve" in three parts and 14 chapters (~82,000 Chinese characters):
+
+1. **The personal loop** — restate the goal before anything else, give the agent verification and a feature map, learn to supervise an agent that is faster than you.
+2. **Storing trust in skills and the codebase** — skills as three layers (principles / skills / playbooks), evals as unit tests for skills, slimming prose and turning every correction into architecture, types or lint; a triage → reproduce → fix pipeline where every station can stop the line.
+3. **Overnight delivery** — the four-line overnight contract, a decision log you audit instead of replaying the night, and a few good bots instead of a swarm; a 30-day roadmap and the ROI math.
+
+### What is in this repository
+
+| Directory | Contents | License |
+|---|---|---|
+| [`templates/`](templates/README.md) | Nine ready-to-use templates: feature map, SKILL.md, eval task card & rubric, four-step doc audit, correction-upgrade checklist, cloud pilot checklist, overnight contract & decision log, eight prompts, skill map | **CC BY 4.0** |
+| [`sample/`](sample/00-前言.md) | Preface + Part I chapters 1–3 (Chinese) | All rights reserved, online reading only |
+| [`pipeline/`](pipeline/) | mermaid → SVG figure scripts | MIT |
+
+### Get the book
+
+Paid edition (Chinese): links will be added here once the 掘金小册 / 微信读书 / direct EPUB-PDF editions are live. An English edition is planned.
+
+### Writing
+
+This book was written with AI assistance; the content was reviewed and approved by the author. Methodology sources and further reading are listed in the book's references and acknowledgements.
+
+### Contributing
+
+Issues and PRs are welcome for the templates and scripts. The book text itself is not in this repository; please report errors via issues.
